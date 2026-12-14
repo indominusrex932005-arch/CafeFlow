@@ -1,0 +1,2 @@
+# Python 3.10+ with tkinter. The application uses only the standard library.
+# PyInstaller is optional and used only to build a Windows executable.
